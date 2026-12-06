@@ -465,3 +465,24 @@
 |Period Offline Before Wipe Is Enforced         |P90D                                        |
 |Period Offline Before Access Check             |P1D                                         |
 
+### POC_WIN_U_UMNGD_WindowsApp_AllUsers
+#### Configuration
+|                    setting                    |                   value                    |
+|-----------------------------------------------|--------------------------------------------|
+|Odata type                                     |#microsoft.graph.windowsManagedAppProtection|
+|Display Name                                   |POC_WIN_U_UMNGD_WindowsApp_AllUsers         |
+|Role Scope Tag Ids                             |Default<br/>                                |
+|Print Blocked                                  |True                                        |
+|Allowed Inbound Data Transfer Sources          |allApps                                     |
+|Allowed Outbound Clipboard Sharing Level       |orgDestinationOrgSource                     |
+|Allowed Outbound Data Transfer Destinations    |selectedApps                                |
+|Allowed Inbound Data Transfer Source Apps      |none                                        |
+|Allowed Outbound Data Transfer Destination Apps|oneDriveForBusiness                         |
+|App Action If Unable To Authenticate User      |block                                       |
+|Maximum Allowed Device Threat Level            |notConfigured                               |
+|Mobile Threat Defense Remediation Action       |block                                       |
+|Minimum Required Os Version                    |10.0.26200.0                                |
+|Minimum Warning Os Version                     |10.0.26300.0                                |
+|Period Offline Before Wipe Is Enforced         |P90D                                        |
+|Period Offline Before Access Check             |P1D                                         |
+

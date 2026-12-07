@@ -1,5 +1,5 @@
 $cisServices = @(
-    'Browser', # Computer Browser
+    'Bowser', # Computer Browser
     'IISADMIN', # IIS Admin Service
     'irmon', # Infrared monitor service
     'SharedAccess', # Internet Connection Sharing
@@ -19,12 +19,13 @@ $cisServices = @(
     'XboxGipSvc', # Xbox Accessory Management Service
     'XblAuthManager', # Xbox Live Auth Manager
     'XblGameSave', # Xbox Live Game Save
-    'XboxNetApiSvc'     # Xbox Live Networking Service
+    'XboxNetApiSvc' # Xbox Live Networking Service
 )
 
 # Get current state on the services in the array above.
 $localServices = Get-Service -Name $cisServices -ErrorAction SilentlyContinue
-$notDisabled = 0
+$notDisabledCount = 0
+$notDisabledNames = @()
 
 foreach ($cisService in $cisServices) {
     # Make sure service name in the list matches with local system services.
@@ -33,16 +34,17 @@ foreach ($cisService in $cisServices) {
 
     if ($foundService) {
         if ($foundService.StartType -ne 'Disabled') {
-            $notDisabled++
+            $notDisabledCount++
+            $notDisabledNames += $foundService.Name
         }
     }
 }
 
-if ($notDisabled -gt 0) {
-    Write-Output "Found $notDisabled service(s) that should be disabled for CIS Level 1."
+if ($notDisabledCount -gt 0) {
+    Write-Output "Found $notDisabledCount service(s) ($($notDisabledNames -join ', ')) that should be disabled for CIS Level 1."
     Exit 1
 }
 else {
-    Write-Output "All required servicess are disabled for CIS Level 1."
+    Write-Output "All required services are disabled for CIS Level 1."
     Exit 0
 }

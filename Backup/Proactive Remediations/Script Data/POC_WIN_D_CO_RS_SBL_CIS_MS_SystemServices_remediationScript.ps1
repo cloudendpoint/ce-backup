@@ -1,5 +1,5 @@
 $cisServices = @(
-    'Browser', # Computer Browser
+    'Bowser', # Computer Browser
     'IISADMIN', # IIS Admin Service
     'irmon', # Infrared monitor service
     'SharedAccess', # Internet Connection Sharing
@@ -19,12 +19,13 @@ $cisServices = @(
     'XboxGipSvc', # Xbox Accessory Management Service
     'XblAuthManager', # Xbox Live Auth Manager
     'XblGameSave', # Xbox Live Game Save
-    'XboxNetApiSvc'     # Xbox Live Networking Service
+    'XboxNetApiSvc' # Xbox Live Networking Service
 )
 
 # Get current state on the services in the array above.
 $localServices = Get-Service -Name $cisServices -ErrorAction SilentlyContinue
-$notDisabled = 0
+$notDisabledCount = 0
+$notDisabledNames = @()
 
 try {
     foreach ($service in $cisServices) {
@@ -34,15 +35,16 @@ try {
 
         if ($foundService) {
             if ($foundService.StartType -ne 'Disabled') {
-                $notDisabled++
-                Set-Service $FoundService.Name -StartupType Disabled -Force -ErrorAction SilentlyContinue
+                $notDisabledCount++
+                $notDisabledNames += $foundService.Name
+                Set-Service $FoundService.Name -StartupType Disabled -ErrorAction SilentlyContinue
             }
         }
     }
-    Write-Output "Found $notDisabled service(s) that are now disabled."
+    Write-Output "Found $notDisabledCount service(s) ($($notDisabledNames -join ', ')) that are now disabled."
     Exit 0
 }
 catch {
-    Write-Output "Unable to disable $notDisabled service(s)."
-    Exit 2000
+    Write-Output "Unable to disable $notDisabledCount service(s) ($($notDisabledNames -join ', '))."
+    Exit 1
 }

@@ -4,7 +4,7 @@ Intune backup and documentation generated at cloudendpoint/ce-backup <img align=
 
 **Tenant:** intuneblueprint.com 
 
-**Document updated on:** 07/12/2026 17:42:43 
+**Document updated on:** 08/12/2026 17:19:39 
 
 ## File index 
 

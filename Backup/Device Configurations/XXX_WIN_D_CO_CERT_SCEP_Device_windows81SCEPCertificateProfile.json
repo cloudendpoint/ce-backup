@@ -14,6 +14,8 @@
      "subjectAlternativeNameType": "none",
      "certificateValidityPeriodValue": 1,
      "certificateValidityPeriodScale": "years",
+     "keyAlgorithm": null,
+     "eccCurve": null,
      "scepServerUrls": [
           "https://{{CloudPKIFQDN}}/TrafficGateway/PassThroughRoutingService/CloudPki/CloudPkiService/Scep/ea525c10-ee31-41c6-8167-10b51bb1f723/647e1d4a-4955-472c-8b78-2181d788ff5f"
      ],

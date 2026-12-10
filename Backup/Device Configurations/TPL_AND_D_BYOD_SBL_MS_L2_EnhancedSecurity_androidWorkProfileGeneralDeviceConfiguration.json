@@ -55,5 +55,7 @@
      "workProfileBlockPersonalAppInstallsFromUnknownSources": true,
      "workProfileAccountUse": "blockAll",
      "allowedGoogleAccountDomains": [],
+     "workAccountSetupConfigAuthenticationType": "notEnforced",
+     "isAppInventoryCollectionEnabled": false,
      "blockUnifiedPasswordForWorkProfile": false
 }

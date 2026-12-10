@@ -998,6 +998,8 @@ https://learn.microsoft.com/en-us/intune/intune-service/configuration/windows-he
 |Work Profile Allow Widgets                                   |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources|True                                                         |
 |Work Profile Account Use                                     |allowAllExceptGoogleAccounts                                 |
+|Work Account Setup Config Authentication Type                |notEnforced                                                  |
+|Is App Inventory Collection Enabled                          |False                                                        |
 |Block Unified Password For Work Profile                      |False                                                        |
 
 ### REF_AND_D_BYOD_SBL_CE_SecureConfiguration
@@ -1047,6 +1049,8 @@ https://learn.microsoft.com/en-us/intune/intune-service/configuration/windows-he
 |Work Profile Allow Widgets                                       |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources    |False                                                        |
 |Work Profile Account Use                                         |allowAllExceptGoogleAccounts                                 |
+|Work Account Setup Config Authentication Type                    |notEnforced                                                  |
+|Is App Inventory Collection Enabled                              |False                                                        |
 |Block Unified Password For Work Profile                          |True                                                         |
 
 ### REF_AND_D_BYOD_SBL_NCSC_MS_DataProtection
@@ -1095,6 +1099,8 @@ https://learn.microsoft.com/en-us/intune/device-security/security-configurations
 |Work Profile Allow Widgets                                   |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources|False                                                        |
 |Work Profile Account Use                                     |blockAll                                                     |
+|Work Account Setup Config Authentication Type                |notEnforced                                                  |
+|Is App Inventory Collection Enabled                          |False                                                        |
 |Block Unified Password For Work Profile                      |False                                                        |
 
 ### REF_AND_D_BYOD_SBL_NCSC_MS_DeviceLock
@@ -1151,6 +1157,8 @@ https://learn.microsoft.com/en-us/intune/device-security/security-configurations
 |Work Profile Allow Widgets                                       |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources    |False                                                        |
 |Work Profile Account Use                                         |allowAllExceptGoogleAccounts                                 |
+|Work Account Setup Config Authentication Type                    |notEnforced                                                  |
+|Is App Inventory Collection Enabled                              |False                                                        |
 |Block Unified Password For Work Profile                          |True                                                         |
 
 ### REF_AND_D_BYOD_SBL_NCSC_MS_DeviceManagement
@@ -1199,6 +1207,8 @@ https://learn.microsoft.com/en-us/intune/device-security/security-configurations
 |Work Profile Allow Widgets                                   |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources|True                                                         |
 |Work Profile Account Use                                     |allowAllExceptGoogleAccounts                                 |
+|Work Account Setup Config Authentication Type                |notEnforced                                                  |
+|Is App Inventory Collection Enabled                          |False                                                        |
 |Block Unified Password For Work Profile                      |False                                                        |
 
 ### REF_AND_D_CO_CERT_Trusted
@@ -1741,6 +1751,8 @@ Description: https://learn.microsoft.com/en-us/intune/device-security/security-c
 |Work Profile Allow Widgets                                       |True                                                         |
 |Work Profile Block Personal App Installs From Unknown Sources    |True                                                         |
 |Work Profile Account Use                                         |blockAll                                                     |
+|Work Account Setup Config Authentication Type                    |notEnforced                                                  |
+|Is App Inventory Collection Enabled                              |False                                                        |
 |Block Unified Password For Work Profile                          |False                                                        |
 
 ### TPL_AND_D_BYOD_SBL_MS_L3_HighSecurity
@@ -1786,6 +1798,8 @@ Description: https://learn.microsoft.com/en-us/intune/device-security/security-c
 |Work Profile Allow Widgets                                      |False                                                        |
 |Work Profile Block Personal App Installs From Unknown Sources   |False                                                        |
 |Work Profile Account Use                                        |allowAllExceptGoogleAccounts                                 |
+|Work Account Setup Config Authentication Type                   |notEnforced                                                  |
+|Is App Inventory Collection Enabled                             |False                                                        |
 |Block Unified Password For Work Profile                         |False                                                        |
 
 ### TPL_AND_D_CO_SBL_MS_L1_BasicSecurity

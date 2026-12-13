@@ -43,7 +43,7 @@
      "validOperatingSystemBuildRanges": [
           {
                "description": "Windows 11 25H2",
-               "lowestVersion": "10.0.26200.10248",
+               "lowestVersion": "10.0.26200.10185",
                "highestVersion": "10.0.26200.65535"
           },
           {
@@ -53,7 +53,7 @@
           },
           {
                "description": "Windows 11 26H2",
-               "lowestVersion": "10.0.26300.10248",
+               "lowestVersion": "10.0.26300.10185",
                "highestVersion": "10.0.26300.65535"
           }
      ],

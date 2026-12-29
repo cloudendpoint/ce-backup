@@ -1,0 +1,63 @@
+{
+     "templateId": "4200930c-0da2-4e33-ca01-000000000019",
+     "displayName": "Microsoft-managed: Block high-risk service principals",
+     "state": "enabledForReportingButNotEnforced",
+     "deletedDateTime": null,
+     "partialEnablementStrategy": null,
+     "sessionControls": null,
+     "conditions": {
+          "userRiskLevels": [],
+          "signInRiskLevels": [],
+          "clientAppTypes": [
+               "all"
+          ],
+          "servicePrincipalRiskLevels": [
+               "high"
+          ],
+          "platforms": null,
+          "locations": null,
+          "times": null,
+          "deviceStates": null,
+          "devices": null,
+          "agents": null,
+          "actionsAndDestinations": null,
+          "applications": {
+               "includeApplications": [
+                    "All"
+               ],
+               "excludeApplications": [],
+               "includeUserActions": [],
+               "includeAgentActions": [],
+               "includeAuthenticationContextClassReferences": [],
+               "applicationFilter": null
+          },
+          "users": {
+               "includeUsers": [
+                    "None"
+               ],
+               "excludeUsers": [],
+               "includeGroups": [],
+               "excludeGroups": [],
+               "includeRoles": [],
+               "excludeRoles": [],
+               "includeGuestsOrExternalUsers": null,
+               "excludeGuestsOrExternalUsers": null,
+               "userFilter": null
+          },
+          "clientApplications": {
+               "includeServicePrincipals": [
+                    "ServicePrincipalsInMyTenant"
+               ],
+               "excludeServicePrincipals": []
+          }
+     },
+     "grantControls": {
+          "operator": "OR",
+          "builtInControls": [
+               "block"
+          ],
+          "customAuthenticationFactors": [],
+          "termsOfUse": [],
+          "authenticationStrength": null
+     }
+}
